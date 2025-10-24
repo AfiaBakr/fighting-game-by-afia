@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighting Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container" id="container"> 
+        <img src="image/1-amanohyo.gif" alt="fighter-1" id="fighter-1" class="fighter1">
+        <img src="image/amon-double-dragon-neogeo-stand.gif" alt="fighter-2" id="fighter-2" class="fighter2">
+    </div>
+    <script>
+        Swal.fire({
+      title: "Welcome to Fighting Game",
+      html: `
+        <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 15px;">
+          <button id="btnInstruction" class="swal2-confirm swal2-styled" style="background-color:#3085d6;">Instructions</button>
+          <button id="btnLevel1" class="swal2-confirm swal2-styled" style="background-color:#28a745;">Level 1</button>
+          <button id="btnLevel2" class="swal2-confirm swal2-styled" style="background-color:#ffc107;">Level 2</button>
+          <button id="btnLevel3" class="swal2-confirm swal2-styled" style="background-color:#dc3545;">Level 3</button>
+        </div>
+      `,
+      showConfirmButton: false,
+      allowOutsideClick: false,
+      allowEscapeKey: false,
+      didOpen: () => {
+        document.getElementById("btnInstruction").addEventListener("click", () => {
+          window.location.href = "instruction.html";
+        });
+        document.getElementById("btnLevel1").addEventListener("click", () => {
+          window.location.href = "level1.html";
+        });
+        document.getElementById("btnLevel2").addEventListener("click", () => {
+          window.location.href = "level2.html";
+        });
+        document.getElementById("btnLevel3").addEventListener("click", () => {
+          window.location.href = "level3.html";
+        });
+      }
+    });
+
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instruction</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container" id="container"> 
+        <img src="image/1-amanohyo.gif" alt="fighter-1" id="fighter-1" class="fighter1">
+        <img src="image/amon-double-dragon-neogeo-stand.gif" alt="fighter-2" id="fighter-2" class="fighter2">
+    </div>
+
+
+  <script>
+    Swal.fire({
+      title: "Instructions",
+      html: `
+        <div style="text-align: left; font-size: 16px; margin-top: 10px;">
+          
+          
+          <h4 style="color:#28a745;">Fighter 1 Controls:</h4>
+          <ul style="margin-left: 20px; line-height: 1.6;">
+            <li><b>A</b> → Move Right</li>
+            <li><b>B</b> → Move Left</li>
+            <li><b>S</b> → Attack Alert</li>
+            <li><b>X</b> → Attack</li>
+          </ul>
+
+          <h4 style="color:#dc3545;">Fighter 2 Controls:</h4>
+          <ul style="margin-left: 20px; line-height: 1.6;">
+            <li><b>→</b> (Right Arrow) → Move Right</li>
+            <li><b>←</b> (Left Arrow) → Move Left</li>
+            <li><b>↑</b> (Up Arrow) → Jump / Attack Alert</li>
+            <li><b>Space Bar</b> → Attack</li>
+          </ul>
+        </div>
+
+        <div style="text-align:center; margin-top: 20px;">
+          <button id="btnOk" class="swal2-confirm swal2-styled" style="background-color:#3085d6;">OK</button>
+        </div>
+      `,
+      showConfirmButton: false,
+      allowOutsideClick: false,
+      allowEscapeKey: false,
+      width: "600px",
+      didOpen: () => {
+        document.getElementById("btnOk").addEventListener("click", () => {
+          window.location.href = "index.html";
+        });
+      }
+    });
+    </script> 
+
+</body>
+</html>

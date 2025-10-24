@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-image: url(image/bg-1.gif);
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: bottom;
+    position: relative;
+}
+.container1{
+    background-image: url(image/bg-2.gif);
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: bottom;
+    position: relative;
+}
+.container2{
+    background-image: url(image/bg-3.gif);
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: bottom;
+    position: relative;
+}
+
+#btnBack{
+    text-align:center; 
+    margin-top: 20px;
+    background-color:#94cbff;
+}
+.button1{
+    position: fixed;
+    top: 40px;
+    right: 40px;
+    height: 30px;
+    width: 140px;
+    border: 0;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: 2px 2px gray;
+}
+
+.fighter1{
+    position: absolute;
+    bottom: 20px;
+    height: 220px;
+    left: 10px;
+    object-fit: contain;
+}
+.fighter2{
+    position: absolute;
+    bottom: 20px;
+    height: 210px;
+    right: 10px;
+    object-fit: contain;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fighting Game</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container" id="container1"> 
+        <img src="image/1-amanohyo.gif" alt="fighter-1" id="fighter-1" class="fighter1">
+        <img src="image/amon-double-dragon-neogeo-stand.gif" alt="fighter-2" id="fighter-2" class="fighter2">
+    </div>
+
+    <button class="button1" id="btnBack" >Back to Welcome</button>
+    <script>
+         document.getElementById("btnBack").addEventListener("click", () => {
+          window.location.href = "index.html";
+        })
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
